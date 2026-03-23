@@ -119,8 +119,7 @@ nav {
     width: 250px;
     height: 250px;
     border-radius: 50%;
-    overflow: hidden;
-    /* très important pour que l'image ne dépasse pas */
+    overflow: hidden; /* très important pour que l'image ne dépasse pas */
     margin-bottom: 30px;
     border: 15px solid #4356ff
 }
@@ -200,6 +199,27 @@ select {
     margin: 20px 0;
 }
 
+.card{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 70px;
+    gap: 10px;
+    margin: 0 15px;
+
+}
+
+.line {
+    margin: 0;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0 auto;
+}
+
+
 @media (min-width: 700px) {
 
 
@@ -208,7 +228,6 @@ select {
         display: flex;
         justify-content: space-between;
         align-items: center;
-
 
     }
 
@@ -222,6 +241,9 @@ select {
     .row-contact input {
         flex: 1;
     }
+    .card {
+    grid-template-columns: repeat(3, 1fr);
+}
 
 }
 
@@ -253,4 +275,10 @@ select {
     .grid-container {
         grid-template-columns: repeat(3, 1fr);
     }
+     .card {
+    grid-template-columns: repeat(4, 1fr);
+    padding-top: 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
 }
